@@ -1016,3 +1016,120 @@ footer{
     }
 }
 
+/* ---------------- PROJECTS ---------------- */
+
+.project-batch-title {
+    width: 100%;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+
+/* 3 cards horizontally on normal desktop screens */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin-bottom: 45px;
+    align-items: stretch;
+}
+
+
+/* Individual project card */
+
+.project-card {
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    padding: 28px;
+
+    width: 100%;
+    min-height: 190px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Project title */
+
+.project-card h4 {
+    margin: 0 0 20px 0;
+    line-height: 1.4;
+}
+
+
+/* Project description */
+
+.project-card p {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+
+/* Keep View Project at bottom */
+
+.project-card a {
+    display: inline-block;
+
+    margin-top: auto;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Hover effect */
+
+.project-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (max-width: 1000px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 650px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .project-card {
+        min-height: auto;
+    }
+
+    .project-batch-title {
+        margin-top: 35px;
+    }
+
+}
+
